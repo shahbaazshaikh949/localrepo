@@ -1,0 +1,3 @@
+age=input("enter the age:")
+if age > 60:
+    print{"you are an elder"}
